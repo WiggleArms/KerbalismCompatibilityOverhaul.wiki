@@ -13,4 +13,5 @@ There's a couple steps to setting up the laboratories to produce RocketParts - f
 - SSPX 5.0m Lab: Supports up to 6 Kerbals
 - Mk2 Expansion Lab: Supports up to 4 Kerbals
 - Mk3 Expansion Lab: Supports up to 6 Kerbals
+
 If your labs have workshops installed and Kerbals on board but still aren't working, make sure you have adequate Metal (the raw materials for RocketParts) and Electric Charge (to allow the Kerbals to "fidget" and work properly with the labs), and confirm that the Part Manufacturing process is running.
